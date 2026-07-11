@@ -1,0 +1,12 @@
+{
+  "appId": "com.meety.app",
+  "appName": "Meety",
+  "webDir": "dist",
+  "backgroundColor": "#0d0e11",
+  "android": {
+    "backgroundColor": "#0d0e11"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
